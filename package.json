@@ -37,7 +37,7 @@
     "verify:sessions:v2": "node scripts/firestore/verify_sessions_v2.mjs"
   },
   "engines": {
-    "node": ">=20 <21"
+    "node": ">=24 <25"
   },
   "eslintConfig": {
     "extends": [
